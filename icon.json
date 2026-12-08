@@ -1,0 +1,18 @@
+{
+  "color": "#115e59",
+  "accent": "#f97316",
+  "out": "icons",
+  "alt": "ChanceFables icon: two dice, one cream with three orange pips and one orange with five cream pips",
+  "symbol": [
+    { "rect": [0.12, 0.20, 0.36, 0.36], "fill": "paper" },
+    { "circle": [0.21, 0.29, 0.04], "fill": "accent" },
+    { "circle": [0.30, 0.38, 0.04], "fill": "accent" },
+    { "circle": [0.39, 0.47, 0.04], "fill": "accent" },
+    { "rect": [0.52, 0.44, 0.36, 0.36], "fill": "accent" },
+    { "circle": [0.61, 0.53, 0.04], "fill": "paper" },
+    { "circle": [0.79, 0.53, 0.04], "fill": "paper" },
+    { "circle": [0.70, 0.62, 0.04], "fill": "paper" },
+    { "circle": [0.61, 0.71, 0.04], "fill": "paper" },
+    { "circle": [0.79, 0.71, 0.04], "fill": "paper" }
+  ]
+}
