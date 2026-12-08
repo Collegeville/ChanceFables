@@ -62,7 +62,7 @@
         <h2>How to play</h2>
         <p>Each day brings one question about chance, with four choices. One is right. Each of the other three is exactly what a common mistake gives: adding chances that should multiply, forgetting an overlap, turning a "given that" around.</p>
         <p>You get two tries. Afterwards you see why the right answer is right, which mistake led to each wrong choice, and a one-line moral. Every answer was worked out twice, once by formula and once by counting every outcome.</p>
-        <p>Dice, coins and spinners are fair, and separate tosses and rolls are independent, unless a puzzle says otherwise. Puzzles use real numbers unless they say otherwise, and √ always means the principal (non-negative) root.</p>
+        <p>Dice, coins and spinners are fair, and separate tosses and rolls are independent, unless a puzzle says otherwise.</p>
         <p>ChanceFables is part of the Fables family of games, which keep people sharp at the skills AI now does quickly, so they can still judge its work.</p>`,
       about: `
         <h2>Why these puzzles</h2>
