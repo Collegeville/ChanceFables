@@ -2468,6 +2468,90 @@ window.CHANCEFABLES_BANK = {
    "date": "2027-03-07",
    "serial": 88,
    "puzzleVersion": 2
+  },
+  {
+   "id": "ch-d-0089",
+   "template": "ind-both",
+   "concept": "independence",
+   "level": 2,
+   "title": "Both",
+   "prompt": "Two machines break down independently. On a given day, machine A breaks down with chance 1/2 and machine B with chance 1/5. What is the chance both break down that day?",
+   "choices": [
+    "7/10",
+    "3/5",
+    "7/20",
+    "1/10"
+   ],
+   "answer": 3,
+   "explanation": "For independent events, \"both\" multiplies: 1/2 × 1/5 = 1/10. 7/10: added the chances: adding is for \"either\", and even then only without overlap. 3/5: that's the chance of at least one of them, not both. 7/20: averaged them.",
+   "moral": "\"Both\" for independent events multiplies; it never adds.",
+   "difficultyInputs": {
+    "level": 2,
+    "steps": 1,
+    "size": 1
+   },
+   "difficulty": 4.75,
+   "seed": "chancefables-v1:w0-2:0",
+   "capstone": false,
+   "date": "2027-03-10",
+   "serial": 89,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ch-d-0090",
+   "template": "basics-all-same",
+   "concept": "basics",
+   "level": 1,
+   "title": "All the same",
+   "prompt": "Four fair coins are tossed. What is the chance all four land tails?",
+   "choices": [
+    "1/8",
+    "1/2",
+    "1/5",
+    "1/16"
+   ],
+   "answer": 3,
+   "explanation": "Each try has two equally likely results, so four tries have 2⁴ = 16 equally likely outcomes, and just one is all tails. 1/8: added two outcomes per try, 8, instead of multiplying, 16. 1/2: that's a single try. 1/5: counted outcomes that differ only in order, like HT and TH, as one.",
+   "moral": "Outcomes multiply: list them in order before you count.",
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 1,
+    "size": 1.2
+   },
+   "difficulty": 2.8,
+   "seed": "chancefables-v1:w0-0:0",
+   "capstone": false,
+   "date": "2027-03-22",
+   "serial": 90,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "ch-d-0091",
+   "template": "comp-coins",
+   "concept": "complements",
+   "level": 1,
+   "title": "At least one",
+   "prompt": "Five fair coins are tossed. What is the chance at least one lands tails?",
+   "choices": [
+    "1/2",
+    "1/32",
+    "31/32",
+    "5/6"
+   ],
+   "answer": 2,
+   "explanation": "The only way to fail is that none land tails, with chance (1/2)⁵ = 1/32. So the chance is 1 − 1/32 = 31/32. 1/2: that's one coin. 1/32: that's the chance that every one does, not at least one. 5/6: counted outcomes by how many land tails, as if HT and TH were one outcome.",
+   "moral": "\"At least one\" is easiest as 1 minus \"none\".",
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 2,
+    "size": 1.51
+   },
+   "difficulty": 3.38,
+   "seed": "chancefables-v1:w0-1:0",
+   "capstone": false,
+   "date": "2027-03-23",
+   "serial": 91,
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
