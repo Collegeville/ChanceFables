@@ -3,94 +3,10 @@ window.CHANCEFABLES_BANK = {
  "game": "ChanceFables",
  "seed": "chancefables-v1",
  "generator": "build-bank.js v1",
- "firstDay": "2026-12-14",
+ "firstDay": "2026-12-10",
  "daily": [
   {
    "id": "ch-d-0001",
-   "template": "basics-all-same",
-   "concept": "basics",
-   "level": 1,
-   "title": "All the same",
-   "prompt": "Four fair coins are tossed. What is the chance all four land tails?",
-   "choices": [
-    "1/8",
-    "1/2",
-    "1/5",
-    "1/16"
-   ],
-   "answer": 3,
-   "explanation": "Each try has two equally likely results, so four tries have 2⁴ = 16 equally likely outcomes, and just one is all tails. 1/8: added two outcomes per try, 8, instead of multiplying, 16. 1/2: that's a single try. 1/5: counted outcomes that differ only in order, like HT and TH, as one.",
-   "moral": "Outcomes multiply: list them in order before you count.",
-   "difficultyInputs": {
-    "level": 1,
-    "steps": 1,
-    "size": 1.2
-   },
-   "difficulty": 2.8,
-   "seed": "chancefables-v1:w0-0:0",
-   "capstone": false,
-   "date": "2026-12-14",
-   "serial": 1,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "ch-d-0002",
-   "template": "comp-coins",
-   "concept": "complements",
-   "level": 1,
-   "title": "At least one",
-   "prompt": "Five fair coins are tossed. What is the chance at least one lands tails?",
-   "choices": [
-    "1/2",
-    "1/32",
-    "31/32",
-    "5/6"
-   ],
-   "answer": 2,
-   "explanation": "The only way to fail is that none land tails, with chance (1/2)⁵ = 1/32. So the chance is 1 − 1/32 = 31/32. 1/2: that's one coin. 1/32: that's the chance that every one does, not at least one. 5/6: counted outcomes by how many land tails, as if HT and TH were one outcome.",
-   "moral": "\"At least one\" is easiest as 1 minus \"none\".",
-   "difficultyInputs": {
-    "level": 1,
-    "steps": 2,
-    "size": 1.51
-   },
-   "difficulty": 3.38,
-   "seed": "chancefables-v1:w0-1:0",
-   "capstone": false,
-   "date": "2026-12-15",
-   "serial": 2,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "ch-d-0003",
-   "template": "ind-both",
-   "concept": "independence",
-   "level": 2,
-   "title": "Both",
-   "prompt": "Two machines break down independently. On a given day, machine A breaks down with chance 1/2 and machine B with chance 1/5. What is the chance both break down that day?",
-   "choices": [
-    "7/10",
-    "3/5",
-    "7/20",
-    "1/10"
-   ],
-   "answer": 3,
-   "explanation": "For independent events, \"both\" multiplies: 1/2 × 1/5 = 1/10. 7/10: added the chances: adding is for \"either\", and even then only without overlap. 3/5: that's the chance of at least one of them, not both. 7/20: averaged them.",
-   "moral": "\"Both\" for independent events multiplies; it never adds.",
-   "difficultyInputs": {
-    "level": 2,
-    "steps": 1,
-    "size": 1
-   },
-   "difficulty": 4.75,
-   "seed": "chancefables-v1:w0-2:0",
-   "capstone": false,
-   "date": "2026-12-16",
-   "serial": 3,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "ch-d-0004",
    "template": "add-cards",
    "concept": "addition",
    "level": 2,
@@ -113,12 +29,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.43,
    "seed": "chancefables-v1:w0-3:0",
    "capstone": false,
-   "date": "2026-12-17",
-   "serial": 4,
-   "puzzleVersion": 1
+   "date": "2026-12-10",
+   "serial": 1,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0005",
+   "id": "ch-d-0002",
    "template": "exp-wait",
    "concept": "expectation",
    "level": 3,
@@ -141,12 +57,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 7.7,
    "seed": "chancefables-v1:w0-5:0",
    "capstone": false,
-   "date": "2026-12-18",
-   "serial": 5,
-   "puzzleVersion": 1
+   "date": "2026-12-11",
+   "serial": 2,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0006",
+   "id": "ch-d-0003",
    "template": "cond-at-least-one",
    "concept": "conditional",
    "level": 3,
@@ -169,12 +85,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 7.8,
    "seed": "chancefables-v1:w0-4:0",
    "capstone": false,
-   "date": "2026-12-19",
-   "serial": 6,
-   "puzzleVersion": 1
+   "date": "2026-12-12",
+   "serial": 3,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0007",
+   "id": "ch-d-0004",
    "template": "cap-two-tests",
    "concept": "mixed",
    "level": "capstone",
@@ -197,12 +113,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 10.73,
    "seed": "chancefables-v1:w0-cap:10",
    "capstone": true,
-   "date": "2026-12-20",
-   "serial": 7,
-   "puzzleVersion": 1
+   "date": "2026-12-13",
+   "serial": 4,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0008",
+   "id": "ch-d-0005",
    "template": "ind-coin-streak",
    "concept": "independence",
    "level": 1,
@@ -225,12 +141,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 2.58,
    "seed": "chancefables-v1:w1-1:0",
    "capstone": false,
-   "date": "2026-12-21",
-   "serial": 8,
-   "puzzleVersion": 1
+   "date": "2026-12-14",
+   "serial": 5,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0009",
+   "id": "ch-d-0006",
    "template": "basics-at-least",
    "concept": "basics",
    "level": 1,
@@ -253,12 +169,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "chancefables-v1:w1-0:1",
    "capstone": false,
-   "date": "2026-12-22",
-   "serial": 9,
-   "puzzleVersion": 1
+   "date": "2026-12-15",
+   "serial": 6,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0010",
+   "id": "ch-d-0007",
    "template": "cond-dice",
    "concept": "conditional",
    "level": 2,
@@ -281,12 +197,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.39,
    "seed": "chancefables-v1:w1-3:1",
    "capstone": false,
-   "date": "2026-12-23",
-   "serial": 10,
-   "puzzleVersion": 1
+   "date": "2026-12-16",
+   "serial": 7,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0011",
+   "id": "ch-d-0008",
    "template": "comp-dice",
    "concept": "complements",
    "level": 2,
@@ -309,12 +225,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "chancefables-v1:w1-2:0",
    "capstone": false,
-   "date": "2026-12-24",
-   "serial": 11,
-   "puzzleVersion": 1
+   "date": "2026-12-17",
+   "serial": 8,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0012",
+   "id": "ch-d-0009",
    "template": "add-two-dice",
    "concept": "addition",
    "level": 3,
@@ -337,12 +253,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 7.89,
    "seed": "chancefables-v1:w1-4:0",
    "capstone": false,
-   "date": "2026-12-25",
-   "serial": 12,
-   "puzzleVersion": 1
+   "date": "2026-12-18",
+   "serial": 9,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0013",
+   "id": "ch-d-0010",
    "template": "bayes-test",
    "concept": "bayes",
    "level": 3,
@@ -365,12 +281,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 8.15,
    "seed": "chancefables-v1:w1-5:0",
    "capstone": false,
-   "date": "2026-12-26",
-   "serial": 13,
-   "puzzleVersion": 1
+   "date": "2026-12-19",
+   "serial": 10,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0014",
+   "id": "ch-d-0011",
    "template": "cap-de-mere",
    "concept": "mixed",
    "level": "capstone",
@@ -393,12 +309,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 10.8,
    "seed": "chancefables-v1:w1-cap:0",
    "capstone": true,
-   "date": "2026-12-27",
-   "serial": 14,
-   "puzzleVersion": 1
+   "date": "2026-12-20",
+   "serial": 11,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0015",
+   "id": "ch-d-0012",
    "template": "ind-drought",
    "concept": "independence",
    "level": 1,
@@ -421,12 +337,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 2.7,
    "seed": "chancefables-v1:w2-0:0",
    "capstone": false,
-   "date": "2026-12-28",
-   "serial": 15,
-   "puzzleVersion": 1
+   "date": "2026-12-21",
+   "serial": 12,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0016",
+   "id": "ch-d-0013",
    "template": "add-die",
    "concept": "addition",
    "level": 1,
@@ -449,12 +365,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 3.2,
    "seed": "chancefables-v1:w2-1:0",
    "capstone": false,
-   "date": "2026-12-29",
-   "serial": 16,
-   "puzzleVersion": 1
+   "date": "2026-12-22",
+   "serial": 13,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0017",
+   "id": "ch-d-0014",
    "template": "basics-dice-sum",
    "concept": "basics",
    "level": 2,
@@ -477,12 +393,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.45,
    "seed": "chancefables-v1:w2-2:0",
    "capstone": false,
-   "date": "2026-12-30",
-   "serial": 17,
-   "puzzleVersion": 1
+   "date": "2026-12-23",
+   "serial": 14,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0018",
+   "id": "ch-d-0015",
    "template": "cond-table",
    "concept": "conditional",
    "level": 2,
@@ -505,12 +421,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.58,
    "seed": "chancefables-v1:w2-3:0",
    "capstone": false,
-   "date": "2026-12-31",
-   "serial": 18,
-   "puzzleVersion": 1
+   "date": "2026-12-24",
+   "serial": 15,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0019",
+   "id": "ch-d-0016",
    "template": "comp-tries",
    "concept": "complements",
    "level": 3,
@@ -533,12 +449,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 8.08,
    "seed": "chancefables-v1:w2-4:0",
    "capstone": false,
-   "date": "2027-01-01",
-   "serial": 19,
-   "puzzleVersion": 1
+   "date": "2026-12-25",
+   "serial": 16,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0020",
+   "id": "ch-d-0017",
    "template": "bayes-machines",
    "concept": "bayes",
    "level": 3,
@@ -561,12 +477,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 8.15,
    "seed": "chancefables-v1:w2-5:1",
    "capstone": false,
-   "date": "2027-01-02",
-   "serial": 20,
-   "puzzleVersion": 1
+   "date": "2026-12-26",
+   "serial": 17,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0021",
+   "id": "ch-d-0018",
    "template": "cap-expect-vs-chance",
    "concept": "mixed",
    "level": "capstone",
@@ -589,12 +505,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 10.58,
    "seed": "chancefables-v1:w2-cap:0",
    "capstone": true,
-   "date": "2027-01-03",
-   "serial": 21,
-   "puzzleVersion": 1
+   "date": "2026-12-27",
+   "serial": 18,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0022",
+   "id": "ch-d-0019",
    "template": "exp-die",
    "concept": "expectation",
    "level": 1,
@@ -617,12 +533,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 2.73,
    "seed": "chancefables-v1:w3-1:1",
    "capstone": false,
-   "date": "2027-01-04",
-   "serial": 22,
-   "puzzleVersion": 1
+   "date": "2026-12-28",
+   "serial": 19,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0023",
+   "id": "ch-d-0020",
    "template": "cond-die",
    "concept": "conditional",
    "level": 1,
@@ -645,12 +561,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 3.27,
    "seed": "chancefables-v1:w3-0:0",
    "capstone": false,
-   "date": "2027-01-05",
-   "serial": 23,
-   "puzzleVersion": 1
+   "date": "2026-12-29",
+   "serial": 20,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0024",
+   "id": "ch-d-0021",
    "template": "bayes-bags",
    "concept": "bayes",
    "level": 2,
@@ -673,12 +589,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 6.04,
    "seed": "chancefables-v1:w3-2:0",
    "capstone": false,
-   "date": "2027-01-06",
-   "serial": 24,
-   "puzzleVersion": 1
+   "date": "2026-12-30",
+   "serial": 21,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0025",
+   "id": "ch-d-0022",
    "template": "bday-dice",
    "concept": "birthday",
    "level": 2,
@@ -701,12 +617,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 6.08,
    "seed": "chancefables-v1:w3-3:0",
    "capstone": false,
-   "date": "2027-01-07",
-   "serial": 25,
-   "puzzleVersion": 1
+   "date": "2026-12-31",
+   "serial": 22,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0026",
+   "id": "ch-d-0023",
    "template": "ind-no-replace",
    "concept": "independence",
    "level": 3,
@@ -729,12 +645,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 7.44,
    "seed": "chancefables-v1:w3-4:0",
    "capstone": false,
-   "date": "2027-01-08",
-   "serial": 26,
-   "puzzleVersion": 1
+   "date": "2027-01-01",
+   "serial": 23,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0027",
+   "id": "ch-d-0024",
    "template": "dist-dice",
    "concept": "distributions",
    "level": 3,
@@ -757,12 +673,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 8.08,
    "seed": "chancefables-v1:w3-5:0",
    "capstone": false,
-   "date": "2027-01-09",
-   "serial": 27,
-   "puzzleVersion": 1
+   "date": "2027-01-02",
+   "serial": 24,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0028",
+   "id": "ch-d-0025",
    "template": "cap-yours",
    "concept": "mixed",
    "level": "capstone",
@@ -785,12 +701,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 10.77,
    "seed": "chancefables-v1:w3-cap:0",
    "capstone": true,
-   "date": "2027-01-10",
-   "serial": 28,
-   "puzzleVersion": 1
+   "date": "2027-01-03",
+   "serial": 25,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0029",
+   "id": "ch-d-0026",
    "template": "bday-pairs",
    "concept": "birthday",
    "level": 1,
@@ -813,12 +729,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 2.86,
    "seed": "chancefables-v1:w4-0:0",
    "capstone": false,
-   "date": "2027-01-11",
-   "serial": 29,
-   "puzzleVersion": 1
+   "date": "2027-01-04",
+   "serial": 26,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0030",
+   "id": "ch-d-0027",
    "template": "dist-orders",
    "concept": "distributions",
    "level": 1,
@@ -841,12 +757,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 3.3,
    "seed": "chancefables-v1:w4-1:0",
    "capstone": false,
-   "date": "2027-01-12",
-   "serial": 30,
-   "puzzleVersion": 1
+   "date": "2027-01-05",
+   "serial": 27,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0031",
+   "id": "ch-d-0028",
    "template": "exp-game",
    "concept": "expectation",
    "level": 2,
@@ -869,12 +785,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "chancefables-v1:w4-3:1",
    "capstone": false,
-   "date": "2027-01-13",
-   "serial": 31,
-   "puzzleVersion": 1
+   "date": "2027-01-06",
+   "serial": 28,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0032",
+   "id": "ch-d-0029",
    "template": "exp-sum",
    "concept": "expectation",
    "level": 2,
@@ -897,12 +813,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.58,
    "seed": "chancefables-v1:w4-2:0",
    "capstone": false,
-   "date": "2027-01-14",
-   "serial": 32,
-   "puzzleVersion": 1
+   "date": "2027-01-07",
+   "serial": 29,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0033",
+   "id": "ch-d-0030",
    "template": "dist-shots",
    "concept": "distributions",
    "level": 3,
@@ -925,12 +841,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 7.8,
    "seed": "chancefables-v1:w4-5:3",
    "capstone": false,
-   "date": "2027-01-15",
-   "serial": 33,
-   "puzzleVersion": 1
+   "date": "2027-01-08",
+   "serial": 30,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0034",
+   "id": "ch-d-0031",
    "template": "bday-classic",
    "concept": "birthday",
    "level": 3,
@@ -953,12 +869,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 8.14,
    "seed": "chancefables-v1:w4-4:0",
    "capstone": false,
-   "date": "2027-01-16",
-   "serial": 34,
-   "puzzleVersion": 1
+   "date": "2027-01-09",
+   "serial": 31,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0035",
+   "id": "ch-d-0032",
    "template": "cap-given-sum",
    "concept": "mixed",
    "level": "capstone",
@@ -981,12 +897,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 10.39,
    "seed": "chancefables-v1:w4-cap:0",
    "capstone": true,
-   "date": "2027-01-17",
-   "serial": 35,
-   "puzzleVersion": 1
+   "date": "2027-01-10",
+   "serial": 32,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0036",
+   "id": "ch-d-0033",
    "template": "basics-all-same",
    "concept": "basics",
    "level": 1,
@@ -1009,12 +925,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 2.73,
    "seed": "chancefables-v1:w5-0:1",
    "capstone": false,
-   "date": "2027-01-18",
-   "serial": 36,
-   "puzzleVersion": 1
+   "date": "2027-01-11",
+   "serial": 33,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0037",
+   "id": "ch-d-0034",
    "template": "comp-coins",
    "concept": "complements",
    "level": 1,
@@ -1037,12 +953,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 3.3,
    "seed": "chancefables-v1:w5-1:0",
    "capstone": false,
-   "date": "2027-01-19",
-   "serial": 37,
-   "puzzleVersion": 1
+   "date": "2027-01-12",
+   "serial": 34,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0038",
+   "id": "ch-d-0035",
    "template": "dist-coins",
    "concept": "distributions",
    "level": 2,
@@ -1065,12 +981,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.38,
    "seed": "chancefables-v1:w5-3:0",
    "capstone": false,
-   "date": "2027-01-20",
-   "serial": 38,
-   "puzzleVersion": 1
+   "date": "2027-01-13",
+   "serial": 35,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0039",
+   "id": "ch-d-0036",
    "template": "bday-month",
    "concept": "birthday",
    "level": 2,
@@ -1093,12 +1009,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 6.85,
    "seed": "chancefables-v1:w5-2:0",
    "capstone": false,
-   "date": "2027-01-21",
-   "serial": 39,
-   "puzzleVersion": 1
+   "date": "2027-01-14",
+   "serial": 36,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0040",
+   "id": "ch-d-0037",
    "template": "cond-at-least-one",
    "concept": "conditional",
    "level": 3,
@@ -1121,12 +1037,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 7.73,
    "seed": "chancefables-v1:w5-4:1",
    "capstone": false,
-   "date": "2027-01-22",
-   "serial": 40,
-   "puzzleVersion": 1
+   "date": "2027-01-15",
+   "serial": 37,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0041",
+   "id": "ch-d-0038",
    "template": "exp-wait",
    "concept": "expectation",
    "level": 3,
@@ -1149,12 +1065,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 7.75,
    "seed": "chancefables-v1:w5-5:1",
    "capstone": false,
-   "date": "2027-01-23",
-   "serial": 41,
-   "puzzleVersion": 1
+   "date": "2027-01-16",
+   "serial": 38,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0042",
+   "id": "ch-d-0039",
    "template": "cap-two-tests",
    "concept": "mixed",
    "level": "capstone",
@@ -1177,12 +1093,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 10.73,
    "seed": "chancefables-v1:w5-cap:0",
    "capstone": true,
-   "date": "2027-01-24",
-   "serial": 42,
-   "puzzleVersion": 1
+   "date": "2027-01-17",
+   "serial": 39,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0043",
+   "id": "ch-d-0040",
    "template": "ind-coin-streak",
    "concept": "independence",
    "level": 1,
@@ -1205,12 +1121,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 2.58,
    "seed": "chancefables-v1:w6-1:0",
    "capstone": false,
-   "date": "2027-01-25",
-   "serial": 43,
-   "puzzleVersion": 1
+   "date": "2027-01-18",
+   "serial": 40,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0044",
+   "id": "ch-d-0041",
    "template": "basics-at-least",
    "concept": "basics",
    "level": 1,
@@ -1233,12 +1149,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "chancefables-v1:w6-0:0",
    "capstone": false,
-   "date": "2027-01-26",
-   "serial": 44,
-   "puzzleVersion": 1
+   "date": "2027-01-19",
+   "serial": 41,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0045",
+   "id": "ch-d-0042",
    "template": "add-cards",
    "concept": "addition",
    "level": 2,
@@ -1261,12 +1177,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.43,
    "seed": "chancefables-v1:w6-2:0",
    "capstone": false,
-   "date": "2027-01-27",
-   "serial": 45,
-   "puzzleVersion": 1
+   "date": "2027-01-20",
+   "serial": 42,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0046",
+   "id": "ch-d-0043",
    "template": "comp-dice",
    "concept": "complements",
    "level": 2,
@@ -1289,12 +1205,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.81,
    "seed": "chancefables-v1:w6-3:0",
    "capstone": false,
-   "date": "2027-01-28",
-   "serial": 46,
-   "puzzleVersion": 1
+   "date": "2027-01-21",
+   "serial": 43,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0047",
+   "id": "ch-d-0044",
    "template": "add-two-dice",
    "concept": "addition",
    "level": 3,
@@ -1317,12 +1233,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 7.89,
    "seed": "chancefables-v1:w6-5:0",
    "capstone": false,
-   "date": "2027-01-29",
-   "serial": 47,
-   "puzzleVersion": 1
+   "date": "2027-01-22",
+   "serial": 44,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0048",
+   "id": "ch-d-0045",
    "template": "bayes-test",
    "concept": "bayes",
    "level": 3,
@@ -1345,12 +1261,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 8.15,
    "seed": "chancefables-v1:w6-4:0",
    "capstone": false,
-   "date": "2027-01-30",
-   "serial": 48,
-   "puzzleVersion": 1
+   "date": "2027-01-23",
+   "serial": 45,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0049",
+   "id": "ch-d-0046",
    "template": "cap-de-mere",
    "concept": "mixed",
    "level": "capstone",
@@ -1373,12 +1289,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 10.95,
    "seed": "chancefables-v1:w6-cap:0",
    "capstone": true,
-   "date": "2027-01-31",
-   "serial": 49,
-   "puzzleVersion": 1
+   "date": "2027-01-24",
+   "serial": 46,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0050",
+   "id": "ch-d-0047",
    "template": "ind-drought",
    "concept": "independence",
    "level": 1,
@@ -1401,12 +1317,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 2.7,
    "seed": "chancefables-v1:w7-0:0",
    "capstone": false,
-   "date": "2027-02-01",
-   "serial": 50,
-   "puzzleVersion": 1
+   "date": "2027-01-25",
+   "serial": 47,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0051",
+   "id": "ch-d-0048",
    "template": "add-die",
    "concept": "addition",
    "level": 1,
@@ -1429,12 +1345,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 3.2,
    "seed": "chancefables-v1:w7-1:0",
    "capstone": false,
-   "date": "2027-02-02",
-   "serial": 51,
-   "puzzleVersion": 1
+   "date": "2027-01-26",
+   "serial": 48,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0052",
+   "id": "ch-d-0049",
    "template": "cond-dice",
    "concept": "conditional",
    "level": 2,
@@ -1457,12 +1373,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.39,
    "seed": "chancefables-v1:w7-2:0",
    "capstone": false,
-   "date": "2027-02-03",
-   "serial": 52,
-   "puzzleVersion": 1
+   "date": "2027-01-27",
+   "serial": 49,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0053",
+   "id": "ch-d-0050",
    "template": "basics-dice-sum",
    "concept": "basics",
    "level": 2,
@@ -1485,12 +1401,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.39,
    "seed": "chancefables-v1:w7-3:0",
    "capstone": false,
-   "date": "2027-02-04",
-   "serial": 53,
-   "puzzleVersion": 1
+   "date": "2027-01-28",
+   "serial": 50,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0054",
+   "id": "ch-d-0051",
    "template": "bayes-machines",
    "concept": "bayes",
    "level": 3,
@@ -1513,12 +1429,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 8.15,
    "seed": "chancefables-v1:w7-5:0",
    "capstone": false,
-   "date": "2027-02-05",
-   "serial": 54,
-   "puzzleVersion": 1
+   "date": "2027-01-29",
+   "serial": 51,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0055",
+   "id": "ch-d-0052",
    "template": "comp-tries",
    "concept": "complements",
    "level": 3,
@@ -1541,12 +1457,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 8.4,
    "seed": "chancefables-v1:w7-4:0",
    "capstone": false,
-   "date": "2027-02-06",
-   "serial": 55,
-   "puzzleVersion": 1
+   "date": "2027-01-30",
+   "serial": 52,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0056",
+   "id": "ch-d-0053",
    "template": "cap-expect-vs-chance",
    "concept": "mixed",
    "level": "capstone",
@@ -1569,12 +1485,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 11.17,
    "seed": "chancefables-v1:w7-cap:0",
    "capstone": true,
-   "date": "2027-02-07",
-   "serial": 56,
-   "puzzleVersion": 1
+   "date": "2027-01-31",
+   "serial": 53,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0057",
+   "id": "ch-d-0054",
    "template": "exp-die",
    "concept": "expectation",
    "level": 1,
@@ -1597,12 +1513,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "chancefables-v1:w8-1:0",
    "capstone": false,
-   "date": "2027-02-08",
-   "serial": 57,
-   "puzzleVersion": 1
+   "date": "2027-02-01",
+   "serial": 54,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0058",
+   "id": "ch-d-0055",
    "template": "cond-die",
    "concept": "conditional",
    "level": 1,
@@ -1625,12 +1541,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 3.27,
    "seed": "chancefables-v1:w8-0:0",
    "capstone": false,
-   "date": "2027-02-09",
-   "serial": 58,
-   "puzzleVersion": 1
+   "date": "2027-02-02",
+   "serial": 55,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0059",
+   "id": "ch-d-0056",
    "template": "ind-both",
    "concept": "independence",
    "level": 2,
@@ -1653,12 +1569,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 4.87,
    "seed": "chancefables-v1:w8-2:1",
    "capstone": false,
-   "date": "2027-02-10",
-   "serial": 59,
-   "puzzleVersion": 1
+   "date": "2027-02-03",
+   "serial": 56,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0060",
+   "id": "ch-d-0057",
    "template": "bayes-bags",
    "concept": "bayes",
    "level": 2,
@@ -1681,12 +1597,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 6.02,
    "seed": "chancefables-v1:w8-3:0",
    "capstone": false,
-   "date": "2027-02-11",
-   "serial": 60,
-   "puzzleVersion": 1
+   "date": "2027-02-04",
+   "serial": 57,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0061",
+   "id": "ch-d-0058",
    "template": "ind-no-replace",
    "concept": "independence",
    "level": 3,
@@ -1709,12 +1625,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 7.44,
    "seed": "chancefables-v1:w8-5:0",
    "capstone": false,
-   "date": "2027-02-12",
-   "serial": 61,
-   "puzzleVersion": 1
+   "date": "2027-02-05",
+   "serial": 58,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0062",
+   "id": "ch-d-0059",
    "template": "dist-dice",
    "concept": "distributions",
    "level": 3,
@@ -1737,12 +1653,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 8.28,
    "seed": "chancefables-v1:w8-4:0",
    "capstone": false,
-   "date": "2027-02-13",
-   "serial": 62,
-   "puzzleVersion": 1
+   "date": "2027-02-06",
+   "serial": 59,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0063",
+   "id": "ch-d-0060",
    "template": "cap-yours",
    "concept": "mixed",
    "level": "capstone",
@@ -1765,12 +1681,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 11.14,
    "seed": "chancefables-v1:w8-cap:2",
    "capstone": true,
-   "date": "2027-02-14",
-   "serial": 63,
-   "puzzleVersion": 1
+   "date": "2027-02-07",
+   "serial": 60,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0064",
+   "id": "ch-d-0061",
    "template": "bday-pairs",
    "concept": "birthday",
    "level": 1,
@@ -1793,12 +1709,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 2.82,
    "seed": "chancefables-v1:w9-0:0",
    "capstone": false,
-   "date": "2027-02-15",
-   "serial": 64,
-   "puzzleVersion": 1
+   "date": "2027-02-08",
+   "serial": 61,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0065",
+   "id": "ch-d-0062",
    "template": "dist-orders",
    "concept": "distributions",
    "level": 1,
@@ -1821,12 +1737,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 3.45,
    "seed": "chancefables-v1:w9-1:0",
    "capstone": false,
-   "date": "2027-02-16",
-   "serial": 65,
-   "puzzleVersion": 1
+   "date": "2027-02-09",
+   "serial": 62,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0066",
+   "id": "ch-d-0063",
    "template": "exp-sum",
    "concept": "expectation",
    "level": 2,
@@ -1849,12 +1765,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.39,
    "seed": "chancefables-v1:w9-3:0",
    "capstone": false,
-   "date": "2027-02-17",
-   "serial": 66,
-   "puzzleVersion": 1
+   "date": "2027-02-10",
+   "serial": 63,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0067",
+   "id": "ch-d-0064",
    "template": "cond-table",
    "concept": "conditional",
    "level": 2,
@@ -1877,12 +1793,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "chancefables-v1:w9-2:0",
    "capstone": false,
-   "date": "2027-02-18",
-   "serial": 67,
-   "puzzleVersion": 1
+   "date": "2027-02-11",
+   "serial": 64,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0068",
+   "id": "ch-d-0065",
    "template": "dist-shots",
    "concept": "distributions",
    "level": 3,
@@ -1905,12 +1821,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 7.88,
    "seed": "chancefables-v1:w9-5:2",
    "capstone": false,
-   "date": "2027-02-19",
-   "serial": 68,
-   "puzzleVersion": 1
+   "date": "2027-02-12",
+   "serial": 65,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0069",
+   "id": "ch-d-0066",
    "template": "bday-classic",
    "concept": "birthday",
    "level": 3,
@@ -1933,12 +1849,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 8.14,
    "seed": "chancefables-v1:w9-4:2",
    "capstone": false,
-   "date": "2027-02-20",
-   "serial": 69,
-   "puzzleVersion": 1
+   "date": "2027-02-13",
+   "serial": 66,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0070",
+   "id": "ch-d-0067",
    "template": "cap-given-sum",
    "concept": "mixed",
    "level": "capstone",
@@ -1961,12 +1877,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 10.3,
    "seed": "chancefables-v1:w9-cap:0",
    "capstone": true,
-   "date": "2027-02-21",
-   "serial": 70,
-   "puzzleVersion": 1
+   "date": "2027-02-14",
+   "serial": 67,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0071",
+   "id": "ch-d-0068",
    "template": "basics-all-same",
    "concept": "basics",
    "level": 1,
@@ -1989,12 +1905,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 2.8,
    "seed": "chancefables-v1:w10-0:1",
    "capstone": false,
-   "date": "2027-02-22",
-   "serial": 71,
-   "puzzleVersion": 1
+   "date": "2027-02-15",
+   "serial": 68,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0072",
+   "id": "ch-d-0069",
    "template": "comp-coins",
    "concept": "complements",
    "level": 1,
@@ -2017,12 +1933,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 3.3,
    "seed": "chancefables-v1:w10-1:0",
    "capstone": false,
-   "date": "2027-02-23",
-   "serial": 72,
-   "puzzleVersion": 1
+   "date": "2027-02-16",
+   "serial": 69,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0073",
+   "id": "ch-d-0070",
    "template": "exp-game",
    "concept": "expectation",
    "level": 2,
@@ -2045,12 +1961,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "chancefables-v1:w10-3:2",
    "capstone": false,
-   "date": "2027-02-24",
-   "serial": 73,
-   "puzzleVersion": 1
+   "date": "2027-02-17",
+   "serial": 70,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0074",
+   "id": "ch-d-0071",
    "template": "bday-dice",
    "concept": "birthday",
    "level": 2,
@@ -2073,12 +1989,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 6.58,
    "seed": "chancefables-v1:w10-2:0",
    "capstone": false,
-   "date": "2027-02-25",
-   "serial": 74,
-   "puzzleVersion": 1
+   "date": "2027-02-18",
+   "serial": 71,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0075",
+   "id": "ch-d-0072",
    "template": "exp-wait",
    "concept": "expectation",
    "level": 3,
@@ -2101,12 +2017,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 7.74,
    "seed": "chancefables-v1:w10-5:0",
    "capstone": false,
-   "date": "2027-02-26",
-   "serial": 75,
-   "puzzleVersion": 1
+   "date": "2027-02-19",
+   "serial": 72,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0076",
+   "id": "ch-d-0073",
    "template": "cond-at-least-one",
    "concept": "conditional",
    "level": 3,
@@ -2129,12 +2045,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 7.8,
    "seed": "chancefables-v1:w10-4:2",
    "capstone": false,
-   "date": "2027-02-27",
-   "serial": 76,
-   "puzzleVersion": 1
+   "date": "2027-02-20",
+   "serial": 73,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0077",
+   "id": "ch-d-0074",
    "template": "cap-two-tests",
    "concept": "mixed",
    "level": "capstone",
@@ -2157,12 +2073,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 10.73,
    "seed": "chancefables-v1:w10-cap:9",
    "capstone": true,
-   "date": "2027-02-28",
-   "serial": 77,
-   "puzzleVersion": 1
+   "date": "2027-02-21",
+   "serial": 74,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0078",
+   "id": "ch-d-0075",
    "template": "ind-coin-streak",
    "concept": "independence",
    "level": 1,
@@ -2185,12 +2101,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 2.58,
    "seed": "chancefables-v1:w11-1:1",
    "capstone": false,
-   "date": "2027-03-01",
-   "serial": 78,
-   "puzzleVersion": 1
+   "date": "2027-02-22",
+   "serial": 75,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0079",
+   "id": "ch-d-0076",
    "template": "basics-at-least",
    "concept": "basics",
    "level": 1,
@@ -2213,12 +2129,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 2.83,
    "seed": "chancefables-v1:w11-0:1",
    "capstone": false,
-   "date": "2027-03-02",
-   "serial": 79,
-   "puzzleVersion": 1
+   "date": "2027-02-23",
+   "serial": 76,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0080",
+   "id": "ch-d-0077",
    "template": "dist-coins",
    "concept": "distributions",
    "level": 2,
@@ -2241,12 +2157,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.23,
    "seed": "chancefables-v1:w11-3:0",
    "capstone": false,
-   "date": "2027-03-03",
-   "serial": 80,
-   "puzzleVersion": 1
+   "date": "2027-02-24",
+   "serial": 77,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0081",
+   "id": "ch-d-0078",
    "template": "bday-month",
    "concept": "birthday",
    "level": 2,
@@ -2269,12 +2185,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 6.31,
    "seed": "chancefables-v1:w11-2:0",
    "capstone": false,
-   "date": "2027-03-04",
-   "serial": 81,
-   "puzzleVersion": 1
+   "date": "2027-02-25",
+   "serial": 78,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0082",
+   "id": "ch-d-0079",
    "template": "add-two-dice",
    "concept": "addition",
    "level": 3,
@@ -2297,12 +2213,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 7.89,
    "seed": "chancefables-v1:w11-4:0",
    "capstone": false,
-   "date": "2027-03-05",
-   "serial": 82,
-   "puzzleVersion": 1
+   "date": "2027-02-26",
+   "serial": 79,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0083",
+   "id": "ch-d-0080",
    "template": "bayes-test",
    "concept": "bayes",
    "level": 3,
@@ -2325,12 +2241,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 8.15,
    "seed": "chancefables-v1:w11-5:0",
    "capstone": false,
-   "date": "2027-03-06",
-   "serial": 83,
-   "puzzleVersion": 1
+   "date": "2027-02-27",
+   "serial": 80,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0084",
+   "id": "ch-d-0081",
    "template": "cap-de-mere",
    "concept": "mixed",
    "level": "capstone",
@@ -2353,12 +2269,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 10.89,
    "seed": "chancefables-v1:w11-cap:0",
    "capstone": true,
-   "date": "2027-03-07",
-   "serial": 84,
-   "puzzleVersion": 1
+   "date": "2027-02-28",
+   "serial": 81,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0085",
+   "id": "ch-d-0082",
    "template": "ind-drought",
    "concept": "independence",
    "level": 1,
@@ -2381,12 +2297,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 2.7,
    "seed": "chancefables-v1:w12-0:0",
    "capstone": false,
-   "date": "2027-03-08",
-   "serial": 85,
-   "puzzleVersion": 1
+   "date": "2027-03-01",
+   "serial": 82,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0086",
+   "id": "ch-d-0083",
    "template": "add-die",
    "concept": "addition",
    "level": 1,
@@ -2409,12 +2325,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 3.27,
    "seed": "chancefables-v1:w12-1:3",
    "capstone": false,
-   "date": "2027-03-09",
-   "serial": 86,
-   "puzzleVersion": 1
+   "date": "2027-03-02",
+   "serial": 83,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0087",
+   "id": "ch-d-0084",
    "template": "basics-dice-sum",
    "concept": "basics",
    "level": 2,
@@ -2437,12 +2353,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.39,
    "seed": "chancefables-v1:w12-3:0",
    "capstone": false,
-   "date": "2027-03-10",
-   "serial": 87,
-   "puzzleVersion": 1
+   "date": "2027-03-03",
+   "serial": 84,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0088",
+   "id": "ch-d-0085",
    "template": "comp-dice",
    "concept": "complements",
    "level": 2,
@@ -2465,12 +2381,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 5.78,
    "seed": "chancefables-v1:w12-2:0",
    "capstone": false,
-   "date": "2027-03-11",
-   "serial": 88,
-   "puzzleVersion": 1
+   "date": "2027-03-04",
+   "serial": 85,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0089",
+   "id": "ch-d-0086",
    "template": "bayes-machines",
    "concept": "bayes",
    "level": 3,
@@ -2493,12 +2409,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 8.15,
    "seed": "chancefables-v1:w12-4:3",
    "capstone": false,
-   "date": "2027-03-12",
-   "serial": 89,
-   "puzzleVersion": 1
+   "date": "2027-03-05",
+   "serial": 86,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0090",
+   "id": "ch-d-0087",
    "template": "comp-tries",
    "concept": "complements",
    "level": 3,
@@ -2521,12 +2437,12 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 8.63,
    "seed": "chancefables-v1:w12-5:0",
    "capstone": false,
-   "date": "2027-03-13",
-   "serial": 90,
-   "puzzleVersion": 1
+   "date": "2027-03-06",
+   "serial": 87,
+   "puzzleVersion": 2
   },
   {
-   "id": "ch-d-0091",
+   "id": "ch-d-0088",
    "template": "cap-expect-vs-chance",
    "concept": "mixed",
    "level": "capstone",
@@ -2549,9 +2465,9 @@ window.CHANCEFABLES_BANK = {
    "difficulty": 10.45,
    "seed": "chancefables-v1:w12-cap:0",
    "capstone": true,
-   "date": "2027-03-14",
-   "serial": 91,
-   "puzzleVersion": 1
+   "date": "2027-03-07",
+   "serial": 88,
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
